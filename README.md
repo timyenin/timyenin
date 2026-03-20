@@ -1,1 +1,1 @@
-My name is Tim Yenin. I am a Russian/Ukrainian college student, studying Cybersecurity at the University of North Georgia. I am currently working on setting up a home network and learing programming in Java. I am reachable at tim.yenin@gmail.com. 
+My name is Tim Yenin. I am a Russian/Ukrainian college student, studying Cybersecurity at the University of North Georgia. I am currently working on setting up a home network security lab and programming in Java. I am reachable at tim.yenin@gmail.com. 
